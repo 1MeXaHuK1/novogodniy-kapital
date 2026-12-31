@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081631">
+  <title>Новогодний капитал 5.0 — викторина для компании</title>
+  <meta name="description" content="Семейная викторина для Windows с пультами на телефонах, суперигрой и аукционом настоящих подарков. От трёх игроков.">
+  <meta property="og:title" content="Новогодний капитал · Сезон 2027">
+  <meta property="og:description" content="Заработайте дубли, выиграйте суперприз и устройте аукцион подарков.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://1mexahuk1.github.io/novogodniy-kapital/media/cover.jpg">
+  <link rel="icon" href="media/capital.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Навигация">
+      <span class="edition"><span aria-hidden="true">✦</span> Версия 5.0</span>
+      <a href="#start">Как начать</a>
+      <a href="#help">Помощь</a>
+    </nav>
+    <h1><img src="media/title.webp" width="1360" height="748" alt="Новогодний капитал · Сезон 2027"></h1>
+  </header>
+  <main>
+    <section class="intro" aria-label="Скачать игру">
+      <p class="tag">От 3 игроков <i>✦</i> 1–3 раунда <i>✦</i> Без интернета</p>
+      <p class="pitch">Соберите друзей у телевизора. Угадывайте звуки, решайте ребусы и тратьте заработанные дубли на аукционе настоящих подарков.</p>
+      <a class="download" href="https://github.com/1MeXaHuK1/novogodniy-kapital/releases/download/v5.0/Kapital-2027-v5.0-Windows-x64.zip">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        Скачать для Windows
+      </a>
+      <div class="info">x64 · ZIP · 82 МБ <span> / </span> <a href="https://github.com/1MeXaHuK1/novogodniy-kapital/releases/tag/v5.0">Что нового</a></div>
+    </section>
+    <section class="timing wrap" aria-labelledby="time">
+      <div>
+        <p class="kicker">План на вечер</p>
+        <h2 id="time">Успеем до курантов?</h2>
+        <p>В каждом раунде шесть тем. Финал входит в расчёт, а на торги оставьте ещё немного времени.</p>
+      </div>
+      <div class="picker">
+        <div class="choices" role="group" aria-label="Число раундов">
+          <button type="button" aria-pressed="false" data-min="25–35" data-count="24 вопроса">1 раунд</button>
+          <button type="button" aria-pressed="true" data-min="45–65" data-count="48 вопросов">2 раунда</button>
+          <button type="button" aria-pressed="false" data-min="65–90" data-count="72 вопроса">3 раунда</button>
+        </div>
+        <output aria-live="polite"><strong id="minutes">45–65 мин</strong><span id="count">48 вопросов</span></output>
+        <noscript>1 раунд — 25–35 минут, 2 — 45–65, 3 — 65–90.</noscript>
+      </div>
+    </section>
+    <section id="start" class="wrap setup">
+      <p class="kicker">Быстрый старт</p>
+      <h2>От скачивания до первого вопроса</h2>
+      <ol>
+        <li><h3>Откройте табло</h3><p>Распакуйте ZIP на компьютере и запустите <b>Kapital-2027.exe</b>. Нажмите «Начать игру». Клавиша <kbd>F11</kbd> развернёт табло на весь экран.</p></li>
+        <li><h3>Раздайте пульты</h3><p>Подключитесь к одной домашней сети. Сами отсканируйте «QR ведущего», затем нажмите «Вернуть QR игроков» и покажите код гостям. На телефонах нужен только браузер.</p></li>
+        <li><h3>Выберите режим</h3><p>В режиме «Я веду» принимайте ответы вслух. Хотите играть вместе со всеми? Выберите «Я тоже играю» и нажмите «Сесть за стол». Каждый отвечает со своего телефона.</p></li>
+      </ol>
+      <p class="hint"><i aria-hidden="true">✦</i> Для разминки в лобби есть «Репетиция · 3 задания».</p>
+    </section>
+    <section class="wrap lot">
+      <div class="gift" aria-hidden="true">
+        <svg width="112" height="112" viewBox="0 0 96 96" stroke="#ffda91" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 43v38h62V43M12 30h72v13H12zM42 30v51m12 0V30M48 30C46 6 22 6 24 18q0 12 24 12C51 6 74 6 72 18q0 12-24 12Z"/>
+          <path d="M86 10v12m-6-6h12M8 54v8m-4-4h8"/>
+        </svg>
+      </div>
+      <div><p class="kicker">После суперигры</p>
+        <h2>Продано за пять тысяч!</h2>
+        <p>За что торгуемся? Ведущий обещал «золото» и «профессиональную фототехнику». В каком пакете что лежит, узнаем после удара молотка.</p>
+        <p>Подготовьте пронумерованные пакеты и выберите «Свои лоты». Один балл даёт один дубль на торгах. В одни руки — один пакет. Играете без подарков? Выберите «Без торгов».</p>
+      </div>
+    </section>
+    <section id="help" class="wrap help">
+      <p class="kicker">На всякий случай</p>
+      <h2>Вопросы за тысячу</h2>
+      <details><summary>Нужен ли интернет во время игры?</summary>
+        <p>Интернет нужен только для скачивания. Игра запускается на компьютере и раздаёт пульты по домашней сети. Отдельно устанавливать Node.js или .NET не придётся.</p>
+      </details>
+      <details><summary>Можно обойтись без телефонов?</summary>
+        <p>Да. Выберите «Я веду» и управляйте игрой на компьютере. Следите, чтобы участники не видели правильные ответы на пульте ведущего.</p>
+      </details>
+      <details><summary>Что делать, если QR не открывается?</summary>
+        <p>Проверьте, что телефон подключён к домашнему Wi-Fi и видит компьютер. Гостевая сеть или VPN могут мешать подключению. На экране QR нажмите «Проверить сеть», при необходимости выберите «Другой IP» и отсканируйте код снова. В Windows разрешайте доступ только для доверенной частной сети.</p>
+      </details>
+      <details><summary>Куда пропали кнопки на телевизоре?</summary>
+        <p>При подключённом пульте они скрываются. Подвигайте мышью, чтобы их вернуть. Нажмите <kbd>F10</kbd>, чтобы закрепить. Если связь оборвалась, нажмите «Пауза» и откройте «Управление».</p>
+      </details>
+      <details><summary>Как проверить игру до прихода гостей?</summary>
+        <p>Запустите «Диагностика» → «Полная проверка». Подключите телефоны и выберите «Проверить готовность» в лобби. Сыграйте репетицию и проверьте, что на телевизоре слышен звук.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap">
+    <strong>Автор игры · Артур Богомолов</strong>
+    <div><a href="https://github.com/1MeXaHuK1/novogodniy-kapital#readme">Инструкция</a><a href="https://github.com/1MeXaHuK1/novogodniy-kapital/releases/download/v5.0/SHA256SUMS.txt">SHA-256</a><a href="THIRD-PARTY-NOTICES.txt">Лицензии</a></div>
+  </footer>
+  <script>
+    const buttons = document.querySelectorAll('.choices button');
+    for (const button of buttons) button.addEventListener('click', () => {
+      for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+      document.getElementById('minutes').textContent = button.dataset.min + ' мин';
+      document.getElementById('count').textContent = button.dataset.count;
+    });
+  </script>
+</body>
+</html>
